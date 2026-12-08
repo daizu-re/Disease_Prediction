@@ -1,0 +1,4 @@
+case_name,fever,headache,body_pain,fatigue,rash,nausea,cough,sore_throat,chills,diarrhea,mosquito_exposure,travel_tropical,sick_contact,seasonal_exposure,unsafe_water,contaminated_food
+Example A - mosquito exposure,1,1,1,1,1,0,0,0,1,0,1,1,0,0,0,0
+Example B - flu-like symptoms,1,1,1,1,0,0,1,1,1,0,0,0,1,1,0,0
+Example C - stomach symptoms,1,1,0,1,0,1,0,0,1,1,0,0,0,0,1,1
